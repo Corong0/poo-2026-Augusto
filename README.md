@@ -57,7 +57,7 @@ Requer Python 3 instalado.
 python --version
 ```
 
-## Execucao
+## Execução
 
 Na raiz do projeto:
 
@@ -81,6 +81,5 @@ python -m unittest discover -s tests -v
 
 ## Integrantes do grupo
 
-- Nome: [PENDENTE]
-- Nome: [PENDENTE]
-- Nome: [PENDENTE]
+- Nome: Augusto Coelho
+- Nome: Pedro Coelho
