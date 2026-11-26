@@ -49,7 +49,7 @@ Avaliações/Avaliação_final_4ºbim.py
 
 `Produto` concentra nome e preço. `ProdutoFisico` adiciona peso e `ProdutoDigital` adiciona tamanho de arquivo. As subclasses usam `super().__init__()` e sobrescrevem `exibir_detalhes()`. Os objetos ficam na mesma lista e executam o metodo correspondente sem verificações de tipo.
 
-## Instalacao
+## Instalação
 
 Requer Python 3 instalado.
 
