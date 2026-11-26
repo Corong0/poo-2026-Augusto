@@ -1,0 +1,11 @@
+digraph LojaEletronica {
+  rankdir=TB;
+  node [shape=record, fontname="Arial"];
+
+  Produto [label="{Produto|- __nome: str\l- __preco: float\l|+ get_nome(): str\l+ get_preco(): float\l+ set_nome(nome: str): void\l+ set_preco(preco: float): void\l+ exibir_detalhes(): str\l}"];
+  ProdutoFisico [label="{ProdutoFisico|- __peso: float\l|+ get_peso(): float\l+ set_peso(peso: float): void\l+ exibir_detalhes(): str\l}"];
+  ProdutoDigital [label="{ProdutoDigital|- __tamanho_mb: float\l|+ get_tamanho_mb(): float\l+ set_tamanho_mb(tamanho_mb: float): void\l+ exibir_detalhes(): str\l}"];
+
+  ProdutoFisico -> Produto [arrowtail=empty, dir=back];
+  ProdutoDigital -> Produto [arrowtail=empty, dir=back];
+}
